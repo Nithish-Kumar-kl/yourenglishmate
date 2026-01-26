@@ -12,12 +12,9 @@ const AISection: React.FC = () => {
   const [showKeyWarning, setShowKeyWarning] = useState(false);
   const chatEndRef = useRef<HTMLDivElement>(null);
 
-  const scrollToBottom = () => {
-    chatEndRef.current?.scrollIntoView({ behavior: 'smooth' });
-  };
 
   useEffect(() => {
-    scrollToBottom();
+    // scrollToBottom();
   }, [messages, isTyping]);
 
   const handleSend = async () => {
