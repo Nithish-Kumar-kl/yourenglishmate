@@ -1,7 +1,7 @@
 export const BUSINESS_CONFIG = {
   name: "YourEnglishMate",
   tagline: "Learn English through Tamil. Speak with Confidence.",
-  whatsappNumber: "8667863441",
+  whatsappNumber: "6383342782",
   social: {
     facebook: "https://www.facebook.com/share/1Apvd2eN94/?mibextid=wwXIfr",
     instagram: "https://www.instagram.com/p/DT9ybI6gGp0/?igsh=dnFzaXM2MnpkdmJ6",
