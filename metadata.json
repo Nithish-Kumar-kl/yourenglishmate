@@ -1,0 +1,8 @@
+{
+  "name": "YourEnglishMate - Learn English via Tamil",
+  "description": "A modern, AI-powered platform for Tamil speakers to master spoken English through interactive classes, group discussions, and confidence-building exercises.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
