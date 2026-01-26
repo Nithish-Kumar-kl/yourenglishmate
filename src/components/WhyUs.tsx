@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { BENEFITS, BUSINESS_CONFIG } from '../utils/constants';
+import { BENEFITS } from '../utils/constants';
 import { redirectToWhatsApp } from '../services/whatsappService';
 
 const WhyUs: React.FC = () => {
