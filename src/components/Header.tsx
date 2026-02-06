@@ -37,7 +37,7 @@ const Header: React.FC = () => {
         <div className="flex items-center gap-3 cursor-pointer group" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <Logo />
           <div>
-            <h1 className={`font-bold text-xl leading-none transition-colors text-blue-900`}>
+            <h1 className={`font-bold text-xl leading-none transition-colors ${isMenuOpen || isScrolled  ? 'text-black': 'text-white'}`}>
               {BUSINESS_CONFIG.name}
             </h1>
             <p className={`text-[10px] font-medium transition-colors text-slate-500`}>
@@ -46,12 +46,12 @@ const Header: React.FC = () => {
           </div>
         </div>
         
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-8 text-white">
           {['Home', 'Why Us', 'Courses', 'AI Mate'].map((item) => (
             <button 
               key={item} 
               onClick={() => scrollToSection(item.toLowerCase().replace(' ', '-'))} 
-              className={`font-semibold transition-colors ${isScrolled ? 'text-slate-600 hover:text-blue-600' : 'text-slate-700 hover:text-blue-600'}`}
+              className={`font-semibold transition-colors ${isScrolled ? 'text-black hover:text-purple-400' : 'text-white hover:text-purple-400'}`}
             >
               {item}
             </button>
@@ -65,7 +65,7 @@ const Header: React.FC = () => {
         </nav>
 
         <button 
-          className="md:hidden text-blue-900 p-2"
+          className={`md:hidden ${isMenuOpen || isScrolled ? 'text-black' : 'text-white'} p-2 `}
           onClick={() => setIsMenuOpen(!isMenuOpen)}
         >
           {isMenuOpen ? (
@@ -87,7 +87,7 @@ const Header: React.FC = () => {
             <button 
               key={item} 
               onClick={() => scrollToSection(item.toLowerCase().replace(' ', '-'))} 
-              className="text-left font-semibold text-slate-700 hover:text-blue-600"
+              className="text-left font-semibold text-whit hover:text-purple-400"
             >
               {item}
             </button>
